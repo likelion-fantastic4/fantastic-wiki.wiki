@@ -12,7 +12,7 @@
 
 # Conventions 🎳
 
-* [ 🌈 coding convention ](https://github.com/likelion-fantastic4/fantastic-wiki/wiki/code-convention#-code-convention)
+* [ 🌈 코드 규칙 ](https://github.com/likelion-fantastic4/fantastic-wiki/wiki/code-convention#-code-convention)
 
 # Weekly Retrospective
 
