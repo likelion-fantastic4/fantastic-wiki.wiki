@@ -6,7 +6,7 @@
 
 ***
 
-# 팀 문화 및 컨벤션 🎳
+# Team Culture and Conventions 🎳
 
-*[ㅇㅇ](https://happymemoryies.tistory.com/69#google_vignette)
+* [ 🌈 coding convention ](https://github.com/likelion-fantastic4/fantastic-wiki/wiki/code-convention#-code-convention)
 
