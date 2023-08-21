@@ -16,5 +16,5 @@
 
 # Weekly Retrospective
 
-* [🧘🏻‍♂️ 1주차 회고 ] ()
-* [🤸🏽‍♂️ 2주차 회고 ] ()
+* [🧘🏻‍♂️ 1주차 회고 ] (https://www.naver.com/)
+* [🤸🏽‍♂️ 2주차 회고 ] (https://www.naver.com/)
