@@ -1,6 +1,6 @@
 # 🌈 CODE CONVENTION 
 
-### 🍀 Branch strategy 🫡
+# 🍀 Branch strategy 🫡
 
 
 | prefix  | 설명                                                                      |
@@ -11,7 +11,7 @@
 
 
 
-### 💎 Commit convention 🛠️
+# 💎 Commit convention 🛠️
 커밋 유형 | 의미
 -- | --
 Feat | 새로운 기능 추가
@@ -29,6 +29,8 @@ Remove | 파일을 삭제하는 작업만 수행한 경우
 !HOTFIX | 급하게 치명적인 버그를 고쳐야 하는 경우
 
 
+**브랜치: feat/issue-#이슈번호 | fix/issue-#이슈번호**
+
 ```
-ㅇㄴㄹ
+feat: 어떤 기능 추가
 ```
