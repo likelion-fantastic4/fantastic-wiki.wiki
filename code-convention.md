@@ -13,11 +13,12 @@
 
 # 💎 Commit convention 🛠️  
 
-**브랜치: feat/issue-#이슈번호 | fix/issue-#이슈번호**
+**브랜치: feat/issue-#이슈번호 **
 
 ```
 feat: 어떤 기능 추가
 ```
+  
 
 커밋 유형 | 의미
 -- | --
